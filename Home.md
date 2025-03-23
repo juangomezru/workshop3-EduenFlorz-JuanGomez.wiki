@@ -13,7 +13,7 @@ La siguiente Wiki tiene como propósito:
 
 Para este propósito se usará el sistema planteado en clase [1] del cual podemos ver su funcionamiento a continuación:
 
-![Sistema de monitoreo de nivel de un tanque](https://github.com/juangomezru/workshop3-EduenFlorz-JuanGomez/blob/40a63d220bfdb2ec41ab8ad01d973ab2ce0166f8/Intro1.png) 
+![Sistema de monitoreo de nivel de un tanque](https://github.com/juangomezru/workshop3-EduenFlorz-JuanGomez/blob/40a63d220bfdb2ec41ab8ad01d973ab2ce0166f8/Intro1.png) [Imagén 1. Sistema referencia]
 
 ## Autores
 
